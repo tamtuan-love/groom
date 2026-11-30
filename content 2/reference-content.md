@@ -1,4 +1,4 @@
-# Nội dung tham chiếu: thiệp báo hỷ nhà trai
+# Nội dung tham chiếu: Thiệp mời chung vui
 
 Nguồn duy nhất cho thông tin đám cưới là ảnh thiệp gốc được dùng khi trích nội dung; file ảnh hiện không có trong thư mục `images/`.
 Ngày trích nội dung: 01/11/2026. Thiết kế và luồng tham khảo website tĩnh `thiep-cuoi-online`, không dùng dữ liệu cặp đôi mẫu.
