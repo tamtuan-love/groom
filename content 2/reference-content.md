@@ -1,4 +1,4 @@
-# Nội dung tham chiếu: thiệp báo hỉ nhà trai
+# Nội dung tham chiếu: thiệp báo hỷ nhà trai
 
 Nguồn duy nhất cho thông tin đám cưới là ảnh thiệp gốc được dùng khi trích nội dung; file ảnh hiện không có trong thư mục `images/`.
 Ngày trích nội dung: 01/11/2026. Thiết kế và luồng tham khảo website tĩnh `thiep-cuoi-online`, không dùng dữ liệu cặp đôi mẫu.
@@ -54,7 +54,7 @@ Dấu `&` giữa tên đôi được dùng để diễn đạt biểu tượng h
 
 ## Phạm vi website
 
-- Website `tuantam.love` là thiệp báo hỉ phía nhà trai; lịch tiệc trên đây chỉ dành cho sự kiện nhà trai.
+- Website `tuantam.love` là thiệp báo hỷ phía nhà trai; lịch tiệc trên đây chỉ dành cho sự kiện nhà trai.
 - Tên bố mẹ nhà gái đã có trong ảnh nên được hiển thị đúng theo thiệp. Thời gian, địa điểm sự kiện riêng của nhà gái chưa có; sẽ bổ sung tại repo `tamtuan.love`, không suy đoán hay dùng chung lịch nhà trai.
 - Không có số điện thoại, thông tin ngân hàng hoặc nội dung chuyện tình. RSVP nhà trai lưu vào tab riêng `RSVP_GROOM`; endpoint cần được triển khai riêng trước khi bật gửi.
 - Chưa có ảnh cưới thật. Dùng ảnh PNG hoạt hình tự tạo `images/couple-default.png`; mã tạo ảnh nằm ở `tools/generate-art.swift`.

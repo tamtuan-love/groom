@@ -21,7 +21,7 @@ document.querySelectorAll('[data-map]').forEach((element) => {
 });
 weddingMusic.src = WEDDING.musicFile;
 weddingMusic.loop = true;
-document.title = `${WEDDING.groomShort} & ${WEDDING.brideShort} | Thiệp báo hỉ nhà trai`;
+document.title = `${WEDDING.groomShort} & ${WEDDING.brideShort} | Thiệp báo hỷ nhà trai`;
 
 function renderIcons() {
   if (window.lucide) window.lucide.createIcons();

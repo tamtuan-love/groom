@@ -167,7 +167,7 @@ assert.ok(html.indexOf('id="countdownLabel"') < html.indexOf('id="familyPortrait
 assert.ok(html.indexOf('id="home"') < html.indexOf('id="countdownLabel"'));
 assert.ok(html.includes('THƯ MỜI THAM DỰ LỄ CƯỚI'));
 assert.ok(html.includes('Bạn và Người thương'));
-assert.ok(html.includes('Minh Tuấn &amp; Minh Tâm | Thiệp báo hỉ nhà trai'));
+assert.ok(html.includes('Minh Tuấn &amp; Minh Tâm | Thiệp báo hỷ nhà trai'));
 assert.ok(html.includes('Một tình yêu được khắc trên tim'));
 assert.ok(html.includes('<h3><span data-field="groomFamilyName">Phạm</span> <span data-field="groomShort">Minh Tuấn</span></h3>'));
 assert.ok(html.includes('<h3><span data-field="brideFamilyName">Dương Thị</span> <span data-field="brideShort">Minh Tâm</span></h3>'));

@@ -1,4 +1,4 @@
-# Minh Tuấn & Minh Tâm · Thiệp báo hỉ nhà trai
+# Minh Tuấn & Minh Tâm · Thiệp báo hỷ nhà trai
 
 Website HTML/CSS/JavaScript tĩnh, không cần cài package, build hay backend. Có thể mở [index.html](index.html) trực tiếp để xem nội dung; để phát nhạc, hãy chạy trang qua HTTP hoặc mở bản đã deploy vì một số trình duyệt chặn media trên `file://`.
 
